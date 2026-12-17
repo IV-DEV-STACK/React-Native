@@ -2,7 +2,7 @@
 
 Aplicativo em React Native com Expo para organizar filmes que você já assistiu
 e os que deseja assistir. Os cadastros ficam somente na memória enquanto o
-aplicativo está aberto; não é necessário configurar API ou banco de dados.
+aplicativo está aberto; não sendo necessário configurar API ou banco de dados.
 
 ## Requisitos
 
